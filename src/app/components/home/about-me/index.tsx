@@ -104,7 +104,7 @@ const AboutMe = () => {
 
                 <div className="grid grid-cols-3 py-6 xl:py-10 gap-5 border-b border-mistGray">
                   {[
-                    { count: "1.2+", label: "Years of experience" },
+                    { count: "2.3+", label: "Years of experience" },
                     { count: "12+", label: "Happy Clients" },
                     { count: "24+", label: "Project Completed" },
                   ].map((item, i) => (

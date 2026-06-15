@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://systemmindz.com/sitemap.xml

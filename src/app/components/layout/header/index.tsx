@@ -1,12 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { getImgPath } from "@/utils/image";
 import Logo from "../logo";
 
 const Header = () => {
     const handleDownloadPDF = () => {
         const link = document.createElement("a");
-        link.href = "/SharanMNeeli.pdf";
+        link.href = getImgPath("/SharanMNeeli.pdf");
         link.download = "SharanMNeeli.pdf";
         document.body.appendChild(link);
         link.click();

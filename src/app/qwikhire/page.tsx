@@ -67,7 +67,7 @@ export default function QwikhirePage() {
                             <span className="text-sm bg-primary/10 text-primary px-4 py-1.5 rounded-full font-medium whitespace-nowrap">
                                 Full Stack Developer
                             </span>
-                            <span className="text-sm text-secondary whitespace-nowrap">2025 – Present · iFocus Systec</span>
+                            <span className="text-sm text-secondary whitespace-nowrap">Mar 2025 – Present · iFocus Systec</span>
                         </div>
                     </div>
                 </div>

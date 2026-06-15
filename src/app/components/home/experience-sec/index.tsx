@@ -6,12 +6,13 @@ const projectLinks: Record<string, string> = {
     Qwikhire: "/qwikhire",
     TestServ: "/testserv",
     "Remote TV": "/remote-tv",
+    ValidProfile: "/validprofile",
 };
 
 const ExperienceSec = () => {
     const experiences = [
         {
-            year: "2025",
+            year: "Mar 2025 – Present",
             title: "Software Developer",
             company: "iFocus Systec",
             companyInfo: "ifocussystec.com",
@@ -20,6 +21,17 @@ const ExperienceSec = () => {
             description:
                 "Building AI-enabled assessment and API testing products with secure, scalable backend services and real-time React dashboards for monitoring, reporting, and automation.",
             projects: ["Qwikhire", "TestServ", "Remote TV"],
+        },
+        {
+            year: "Mar 2024 – Feb 2025",
+            title: "Intern Developer",
+            company: "PVH Software Solutions",
+            companyInfo: "validprofile.com",
+            companyLink: "https://validprofile.com",
+            type: "Intern | Full-time",
+            description:
+                "Developed backend services and AI-powered profile management features for ValidProfile, building secure REST APIs with Java, Spring Boot, and role-based access control while integrating Generative AI for resume optimization, ATS scoring, and workflow automation.",
+            projects: ["ValidProfile"],
         },
     ];
 
