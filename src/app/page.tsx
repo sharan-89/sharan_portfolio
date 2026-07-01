@@ -7,6 +7,7 @@ import ExperienceSec from "./components/home/experience-sec";
 import HeroSection from "./components/home/hero-section";
 import LatestWork from "./components/home/latest-work";
 import SkillsSection from "./components/home/skills-section";
+import ProjectsSection from "./components/home/projects-section";
 
 const rawSiteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
@@ -70,6 +71,7 @@ const page = () => {
         <EducationSkills />
         <SkillsSection />
         <LatestWork />
+        <ProjectsSection />
         <Contact />
       </main>
     </>

@@ -22,28 +22,30 @@ const index = () => {
               </div>
               <h2>Software developer</h2>
             </div>
-            <p className="text-secondary font-normal max-w-md xl:max-w-xl">
-              I am the founder of SystemMindz, a startup focused on building
-              practical digital products that solve real business problems with
-              simple, reliable, and user-friendly web solutions.
+            <p className="text-secondary font-normal max-w-lg xl:max-w-2xl text-lg leading-relaxed">
+              I am a Full Stack Developer focused on building scalable web applications with Java and the Spring ecosystem. I design robust
+              backend systems, high-performance RESTful APIs, and responsive
+              frontend experiences using React.js and Tailwind CSS. My work
+              bridges secure system architecture with practical AI-powered
+              automation to solve real business problems.
             </p>
           </div>
           <Image
-            src={getImgPath("/sharan-dp-v2.jpg")}
+            src={getImgPath("/Sharan2.png")}
             alt="sharan-profile"
             width={685}
             height={650}
-            className="block lg:hidden"
+            className="block lg:hidden object-cover"
           />
         </div>
       </div>
       <div className="absolute right-0 top-0 hidden h-auto w-1/2 lg:block 2xl:h-171.5 2xl:w-187.5">
         <Image
-          src={getImgPath("/sharan-dp-v2.jpg")}
+          src={getImgPath("/Sharan2.png")}
           alt="sharan-profile"
           width={685}
           height={650}
-          className=" absolute right-0 top-0 z-1"
+          className="absolute right-0 top-0 z-1 object-cover"
         />
       </div>
     </section>

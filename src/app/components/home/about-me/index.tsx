@@ -34,15 +34,18 @@ const AboutMe = () => {
               </div>
 
               <div className="w-full lg:max-w-2xl flex-1">
-                <p>
-                  I am Sharan M Neeli, a Full Stack Developer focused on building
-                  scalable web applications with Java and the Spring ecosystem.
-                  I design robust backend systems, develop high-performance
-                  RESTful APIs, and build responsive frontend experiences using
-                  React.js and Tailwind CSS. My work includes secure
-                  authentication, system architecture, and practical AI-powered
-                  automation, with production deployments on cloud platforms
-                  like GCP Cloud Run and DigitalOcean.
+                <p className="text-lg leading-relaxed text-black/80">
+                  I am Sharan M Neeli, a passionate Full Stack Developer with a strong 
+                  foundation in building scalable, enterprise-grade web applications. 
+                  I specialize in the Java Spring ecosystem for crafting robust backend 
+                  architectures, and React.js with Tailwind CSS for creating highly 
+                  responsive, intuitive user interfaces. Over my career, I have developed 
+                  deep expertise in designing high-performance RESTful APIs, implementing 
+                  secure authentication protocols, and integrating practical AI-powered 
+                  automation to streamline complex business workflows. My hands-on experience 
+                  also extends to modern DevOps practices, having successfully managed 
+                  production deployments across cloud platforms like GCP Cloud Run and 
+                  DigitalOcean to ensure seamless, reliable software delivery.
                 </p>
 
                 <div className="mt-6 flex flex-col gap-2">
