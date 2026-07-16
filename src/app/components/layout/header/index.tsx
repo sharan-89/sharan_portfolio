@@ -6,6 +6,7 @@ import Logo from "../logo";
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
 
+
 const Header = () => {
     const [isOpen, setIsOpen] = useState(false);
     const pathname = usePathname();
