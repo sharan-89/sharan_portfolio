@@ -1,0 +1,4 @@
+# Static Next.js export. Route the former Next API route to PHP.
+RewriteEngine On
+RewriteRule ^api/send-email/?$ /api/send-email.php [L]
+ErrorDocument 404 /404.html
